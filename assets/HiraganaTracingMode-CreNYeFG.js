@@ -1,1 +1,0 @@
-import{j as a}from"./index-D5GT4GNc.js";import{L as o,H as t,a as e}from"./tracingData-BDFFo_iQ.js";function m({onAddSparkles:r}){return a.jsx(o,{items:e,rowGroups:t,modeLabel:"ひらがな",onAddSparkles:r})}export{m as default};
