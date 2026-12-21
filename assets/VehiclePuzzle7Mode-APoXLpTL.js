@@ -1,1 +1,0 @@
-import{j as o}from"./index-CHeOUlgq.js";import{J as t}from"./JigsawPuzzleBoard-C55YKx0t.js";import{VEHICLE_PUZZLES as r}from"./VehiclePuzzleMode-NYK1Tqka.js";function p({onAddSparkles:e}){return o.jsx(t,{items:r,pieceCount:7,completeEmojis:["🎉","⭐","✨","🌈","🚅"],onAddSparkles:e})}export{p as default};

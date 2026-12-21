@@ -1,0 +1,1 @@
+import{j as a}from"./index-BIDpNChm.js";import{L as o,H as t,a as e}from"./tracingData-BzjuzS-N.js";function m({onAddSparkles:r}){return a.jsx(o,{items:e,rowGroups:t,modeLabel:"ひらがな",onAddSparkles:r})}export{m as default};
