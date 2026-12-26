@@ -1,0 +1,1 @@
+import{j as a}from"./index-nMbIqLV1.js";import{L as o,H as t,a as e}from"./tracingData-_Y8kp8sc.js";function m({onAddSparkles:r}){return a.jsx(o,{items:e,rowGroups:t,modeLabel:"ひらがな",onAddSparkles:r})}export{m as default};
