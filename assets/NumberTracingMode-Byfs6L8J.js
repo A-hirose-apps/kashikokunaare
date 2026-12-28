@@ -1,0 +1,1 @@
+import{j as t}from"./vendor-react-47t8nqXx.js";import{L as o,N as e}from"./tracingData-CSTEaDQA.js";import"./index-DsGrMnGh.js";import"./vendor-motion-Bk1wwvYH.js";function n({onAddSparkles:r}){return t.jsx(o,{items:e,modeLabel:"すうじ",onAddSparkles:r})}export{n as default};
