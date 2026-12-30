@@ -1,1 +1,0 @@
-import{j as a}from"./vendor-react-47t8nqXx.js";import{L as o,H as t,a as e}from"./tracingData-Bb3RgIaC.js";import"./index-B02Llr_T.js";import"./vendor-motion-Bk1wwvYH.js";function p({onAddSparkles:r}){return a.jsx(o,{items:e,rowGroups:t,modeLabel:"ひらがな",onAddSparkles:r})}export{p as default};
